@@ -1,4 +1,5 @@
 # OpenLink MCP Server for ODBC
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/OpenLinkSoftware/mcp-odbc-server)](https://archestra.ai/mcp-catalog/openlinksoftware__mcp-odbc-server)
 
 This document covers the set up and use of a generic ODBC server for the Model Context Protocol (MCP), referred to as an `mcp-odbc` server. It has been developed to provide Large Language Models with transparent access to ODBC-accessible data sources via a Data Source Name configured for a specific ODBC Connector (also called an ODBC Driver).
 
